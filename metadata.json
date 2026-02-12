@@ -1,0 +1,7 @@
+{
+  "name": "Gemini Live Conversational Voice App",
+  "description": "A high-end MERN-structured application featuring a real-time conversational AI voice dashboard powered by Gemini 2.5 Flash Native Audio.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
